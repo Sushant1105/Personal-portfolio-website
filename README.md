@@ -38,7 +38,7 @@ personal-portfolio-website/
 
 1. Clone the repository:
 
-   `git clone YOUR_REPOSITORY_URL`
+   `git clone https://github.com/Sushant1105/Personal-portfolio-website.git`
 
 2. Open the project folder in VS Code.
 
@@ -50,8 +50,4 @@ Coming Soon!
 
 ## Author
 
-Your Name
-
-- GitHub: YOUR_GITHUB_URL
-- LinkedIn: YOUR_LINKEDIN_URL
-- LeetCode: YOUR_LEETCODE_URL
+Sushant Mali
